@@ -43,7 +43,7 @@ All programmatic endpoints live under `/v1/master/*` and require a master key in
 Authorization: Bearer llmgmk_...
 ```
 
-A request with a missing, invalid, inactive, or non-enterprise master key receives a 401 / 403 response.
+A request with a missing, invalid, inactive, or non-enterprise master key receives a 401 / 403 response. A master key is also rejected with `403` when its creator is no longer an owner or admin of the organization (keys are effectively revoked on demotion) or when the organization has been deactivated or deleted.
 
 ## Endpoints
 
@@ -293,6 +293,8 @@ Response (201):
 	}
 }
 ```
+
+API-key create and update requests also accept `providerCompliancePolicy`: a [compliance policy](/features/compliance#api-key-policies) object, or `null` to remove key-specific settings. Key responses include the saved policy. Enabled organization policies remain mandatory; key policies can only add restrictions.
 
 ### Update a gateway API key
 

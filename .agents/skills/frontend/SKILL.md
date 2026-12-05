@@ -23,10 +23,21 @@ description: Build and change LLM Gateway Next.js frontends — apps/ui, apps/pl
 - New org-level dashboard pages live under `apps/ui/src/app/dashboard/[orgId]/org/`; every other segment there is parsed as a `projectId`.
 - Portaled popovers inside a `Dialog` use the shared `DialogSafePopover` (`packages/shared/src/components/ui/popover.tsx`), which stays inside the dialog's scroll lock.
 
+## Bundle size
+
+- In a server component or other server-only module, import from a `@llmgateway/shared/<module>` subpath (`carrier-mark`, `system-banner-loader`, …) when one exists. A server-side import through the `@llmgateway/shared` or `@llmgateway/shared/components` barrel can register every client component in the barrel for that route, and the route then ships all of them.
+- To see what a route ships, add `--analyze` to the app's `next build` (Turbopack apps; `apps/docs` builds with webpack). The report lands in `.next/diagnostics/analyze`.
+
 ## Display
 
 - Format counts and chart values with `formatNumber`, `formatCompactNumber`, and `formatChartValue` from `@llmgateway/shared/number-format`. Keep date, currency, and CSV formatting separate.
 - Format chart tooltip values with `ChartTooltipContent`'s `valueFormatter`; `formatter` replaces the whole row and drops series labels.
 - Chart tooltips list rows by value, largest first. `ChartTooltipContent` already does this; a custom tooltip must order its rows with `sortTooltipPayload` or `sortByValueDesc` from `@llmgateway/shared/chart-tooltip`.
+
+## UI verification
+
+- Before calling any UI change done, load each changed route with browser automation in light and dark mode, at desktop and mobile (about 390px) widths, and look at every screenshot. In `apps/ui` the theme follows the system by default (`next-themes`, storage key `theme`): set that key to `light` or `dark` for each theme, then reload, since a stored value overrides `prefers-color-scheme` emulation.
+- Click every CTA and link you added or touched. Not done until both themes and the mobile layout were viewed.
+- For accessibility or performance work, use the `accessibility` and `core-web-vitals` skills.
 
 Before a PR, follow the screenshot rules in the `pull-request` skill.

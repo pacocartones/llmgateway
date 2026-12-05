@@ -25,7 +25,10 @@ import {
 	SelectTrigger,
 	SelectValue,
 } from "@/lib/components/select";
+import { hasEnterpriseFeature } from "@/lib/enterprise-feature-access";
 import { useFetchClient } from "@/lib/fetch-client";
+
+import { isOrganizationAdmin } from "@llmgateway/shared/organization-roles";
 
 import { ContactSalesCard } from "./contact-sales-card";
 
@@ -90,8 +93,8 @@ export function SecurityEventsClient() {
 	const [statsDays, setStatsDays] = useState<string>("7");
 
 	const canViewEvents =
-		selectedOrganization?.enterpriseAccess === true &&
-		(currentUserRole === "owner" || currentUserRole === "admin");
+		hasEnterpriseFeature(selectedOrganization, "guardrails") &&
+		isOrganizationAdmin(currentUserRole);
 
 	const fetchStats = useCallback(async () => {
 		try {
@@ -188,7 +191,7 @@ export function SecurityEventsClient() {
 		}
 	}, [canViewEvents, fetchStats]);
 
-	if (selectedOrganization?.enterpriseAccess !== true) {
+	if (!hasEnterpriseFeature(selectedOrganization, "guardrails")) {
 		return <ContactSalesCard />;
 	}
 
@@ -200,21 +203,23 @@ export function SecurityEventsClient() {
 		);
 	}
 
-	if (currentUserRole !== "owner" && currentUserRole !== "admin") {
+	if (!isOrganizationAdmin(currentUserRole)) {
 		return (
-			<Card>
-				<CardHeader>
-					<CardTitle>Access Denied</CardTitle>
-					<CardDescription>
-						Only organization owners and admins can view security events.
-					</CardDescription>
-				</CardHeader>
-			</Card>
+			<div className="p-4 pt-6 md:p-8">
+				<Card>
+					<CardHeader>
+						<CardTitle>Access Denied</CardTitle>
+						<CardDescription>
+							Only organization owners and admins can view security events.
+						</CardDescription>
+					</CardHeader>
+				</Card>
+			</div>
 		);
 	}
 
 	return (
-		<div className="space-y-6">
+		<div className="space-y-6 p-4 pt-6 md:p-8">
 			{/* Stats overview */}
 			<div className="space-y-4">
 				<div className="flex items-center justify-between gap-2">
