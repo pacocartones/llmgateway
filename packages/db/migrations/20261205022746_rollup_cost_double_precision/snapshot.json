@@ -1,0 +1,4095 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "3e70c883-4d9c-4315-b2b2-b39cba9d4a52",
+  "prevIds": [
+    "7b133f35-7f02-4c79-a4ab-87e857352c29"
+  ],
+  "footprints": [
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.cost"
+      ],
+      "sqlHash": "a1e3fadc3da89c8b"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.input_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.input_cost"
+      ],
+      "sqlHash": "381a7ef0babfbf77"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.output_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.output_cost"
+      ],
+      "sqlHash": "64aa567adf892014"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "request_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.request_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.request_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.request_cost"
+      ],
+      "sqlHash": "5fa883a44174e61a"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.data_storage_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.data_storage_cost"
+      ],
+      "sqlHash": "6424445515d7f293"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "discount_savings"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.discount_savings.type",
+        "s|colprop|public.api_key_hourly_model_stats.discount_savings.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.discount_savings"
+      ],
+      "sqlHash": "9bea935781d33ab1"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "image_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.image_input_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.image_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.image_input_cost"
+      ],
+      "sqlHash": "f0e3f24bfc68e02b"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "image_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.image_output_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.image_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.image_output_cost"
+      ],
+      "sqlHash": "24cdf2c451154f51"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.cached_input_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.cached_input_cost"
+      ],
+      "sqlHash": "167f293db48973b5"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "credits_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.credits_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.credits_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.credits_cost"
+      ],
+      "sqlHash": "6b3da31680960b29"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "api_keys_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.api_keys_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.api_keys_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.api_keys_cost"
+      ],
+      "sqlHash": "cbabfd2859ad9bbf"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "credits_data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.credits_data_storage_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.credits_data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.credits_data_storage_cost"
+      ],
+      "sqlHash": "6ed0435298d33aee"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "api_keys_data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.api_keys_data_storage_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.api_keys_data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.api_keys_data_storage_cost"
+      ],
+      "sqlHash": "362fc7f5ec784a87"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.cost.type",
+        "s|colprop|public.api_key_hourly_stats.cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.cost"
+      ],
+      "sqlHash": "6870fc685313e8f4"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.input_cost.type",
+        "s|colprop|public.api_key_hourly_stats.input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.input_cost"
+      ],
+      "sqlHash": "4c915f116606247f"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.output_cost.type",
+        "s|colprop|public.api_key_hourly_stats.output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.output_cost"
+      ],
+      "sqlHash": "2f725aeab7817b46"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "request_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.request_cost.type",
+        "s|colprop|public.api_key_hourly_stats.request_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.request_cost"
+      ],
+      "sqlHash": "e890dcb3a5cd4228"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.data_storage_cost.type",
+        "s|colprop|public.api_key_hourly_stats.data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.data_storage_cost"
+      ],
+      "sqlHash": "99971b5b220e3562"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "discount_savings"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.discount_savings.type",
+        "s|colprop|public.api_key_hourly_stats.discount_savings.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.discount_savings"
+      ],
+      "sqlHash": "f963e07e0e764d71"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "image_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.image_input_cost.type",
+        "s|colprop|public.api_key_hourly_stats.image_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.image_input_cost"
+      ],
+      "sqlHash": "9dca02edc6679440"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "image_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.image_output_cost.type",
+        "s|colprop|public.api_key_hourly_stats.image_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.image_output_cost"
+      ],
+      "sqlHash": "c9394932be0a0231"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.cached_input_cost.type",
+        "s|colprop|public.api_key_hourly_stats.cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.cached_input_cost"
+      ],
+      "sqlHash": "a718dd45c348ac2b"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "credits_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.credits_cost.type",
+        "s|colprop|public.api_key_hourly_stats.credits_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.credits_cost"
+      ],
+      "sqlHash": "c4a8fa336bf7c9a9"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "api_keys_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.api_keys_cost.type",
+        "s|colprop|public.api_key_hourly_stats.api_keys_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.api_keys_cost"
+      ],
+      "sqlHash": "93ba384489b7407a"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "credits_data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.credits_data_storage_cost.type",
+        "s|colprop|public.api_key_hourly_stats.credits_data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.credits_data_storage_cost"
+      ],
+      "sqlHash": "12cb0c7df08ebff7"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "api_keys_data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.api_keys_data_storage_cost.type",
+        "s|colprop|public.api_key_hourly_stats.api_keys_data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.api_keys_data_storage_cost"
+      ],
+      "sqlHash": "6e303d1bb4996d63"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.cost.type",
+        "s|colprop|public.project_hourly_model_stats.cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.cost"
+      ],
+      "sqlHash": "04fc716f7ec14613"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.input_cost.type",
+        "s|colprop|public.project_hourly_model_stats.input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.input_cost"
+      ],
+      "sqlHash": "42883368336f73d0"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.output_cost.type",
+        "s|colprop|public.project_hourly_model_stats.output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.output_cost"
+      ],
+      "sqlHash": "3d7c84f36abb9570"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "request_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.request_cost.type",
+        "s|colprop|public.project_hourly_model_stats.request_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.request_cost"
+      ],
+      "sqlHash": "eda6731d19daae40"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.data_storage_cost.type",
+        "s|colprop|public.project_hourly_model_stats.data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.data_storage_cost"
+      ],
+      "sqlHash": "42ef69a3dff053fc"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "discount_savings"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.discount_savings.type",
+        "s|colprop|public.project_hourly_model_stats.discount_savings.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.discount_savings"
+      ],
+      "sqlHash": "269940b0d8940f08"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "image_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.image_input_cost.type",
+        "s|colprop|public.project_hourly_model_stats.image_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.image_input_cost"
+      ],
+      "sqlHash": "2d8f77c4a951bfc5"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "image_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.image_output_cost.type",
+        "s|colprop|public.project_hourly_model_stats.image_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.image_output_cost"
+      ],
+      "sqlHash": "62c7fb16ebe0facc"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.cached_input_cost.type",
+        "s|colprop|public.project_hourly_model_stats.cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.cached_input_cost"
+      ],
+      "sqlHash": "fa1fcfdf95628b9c"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "credits_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.credits_cost.type",
+        "s|colprop|public.project_hourly_model_stats.credits_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.credits_cost"
+      ],
+      "sqlHash": "b479a197bbc516d6"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "api_keys_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.api_keys_cost.type",
+        "s|colprop|public.project_hourly_model_stats.api_keys_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.api_keys_cost"
+      ],
+      "sqlHash": "3a37436df0f4211d"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "credits_data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.credits_data_storage_cost.type",
+        "s|colprop|public.project_hourly_model_stats.credits_data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.credits_data_storage_cost"
+      ],
+      "sqlHash": "ccec5bf174f9fa1d"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "api_keys_data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.api_keys_data_storage_cost.type",
+        "s|colprop|public.project_hourly_model_stats.api_keys_data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.api_keys_data_storage_cost"
+      ],
+      "sqlHash": "edc4c346bf6ab0a1"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.cost.type",
+        "s|colprop|public.project_hourly_stats.cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.cost"
+      ],
+      "sqlHash": "a8886e32dd2644f5"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.input_cost.type",
+        "s|colprop|public.project_hourly_stats.input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.input_cost"
+      ],
+      "sqlHash": "2ab39bbbaa60f71d"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.output_cost.type",
+        "s|colprop|public.project_hourly_stats.output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.output_cost"
+      ],
+      "sqlHash": "754f77a1f3e979c8"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "request_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.request_cost.type",
+        "s|colprop|public.project_hourly_stats.request_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.request_cost"
+      ],
+      "sqlHash": "8349763fbec9b210"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.data_storage_cost.type",
+        "s|colprop|public.project_hourly_stats.data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.data_storage_cost"
+      ],
+      "sqlHash": "3350757d7876b53c"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "discount_savings"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.discount_savings.type",
+        "s|colprop|public.project_hourly_stats.discount_savings.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.discount_savings"
+      ],
+      "sqlHash": "0dc6a73f82f289eb"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "image_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.image_input_cost.type",
+        "s|colprop|public.project_hourly_stats.image_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.image_input_cost"
+      ],
+      "sqlHash": "641601c55ce212b7"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "image_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.image_output_cost.type",
+        "s|colprop|public.project_hourly_stats.image_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.image_output_cost"
+      ],
+      "sqlHash": "f2cb1676351b680b"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.cached_input_cost.type",
+        "s|colprop|public.project_hourly_stats.cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.cached_input_cost"
+      ],
+      "sqlHash": "d0f080d8a795f960"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "credits_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.credits_cost.type",
+        "s|colprop|public.project_hourly_stats.credits_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.credits_cost"
+      ],
+      "sqlHash": "6cd06d5c2b2892df"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "api_keys_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.api_keys_cost.type",
+        "s|colprop|public.project_hourly_stats.api_keys_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.api_keys_cost"
+      ],
+      "sqlHash": "d9006f1845768691"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "credits_data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.credits_data_storage_cost.type",
+        "s|colprop|public.project_hourly_stats.credits_data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.credits_data_storage_cost"
+      ],
+      "sqlHash": "ac54163cd4e49711"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "api_keys_data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.api_keys_data_storage_cost.type",
+        "s|colprop|public.project_hourly_stats.api_keys_data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.api_keys_data_storage_cost"
+      ],
+      "sqlHash": "9ab60110bcfc5d21"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_history",
+        "total_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_history.total_cost.type",
+        "s|colprop|public.model_history.total_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_history",
+        "n|sch|public",
+        "n|col|public.model_history.total_cost"
+      ],
+      "sqlHash": "713b5e6496ba4895"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_provider_mapping_history",
+        "total_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_provider_mapping_history.total_cost.type",
+        "s|colprop|public.model_provider_mapping_history.total_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_provider_mapping_history",
+        "n|sch|public",
+        "n|col|public.model_provider_mapping_history.total_cost"
+      ],
+      "sqlHash": "8ee4b73cdedbf547"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "video_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.video_output_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.video_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.video_output_cost"
+      ],
+      "sqlHash": "205ec383939eff63"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "video_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.video_output_cost.type",
+        "s|colprop|public.api_key_hourly_stats.video_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.video_output_cost"
+      ],
+      "sqlHash": "74b26c2581eae428"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "video_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.video_output_cost.type",
+        "s|colprop|public.project_hourly_model_stats.video_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.video_output_cost"
+      ],
+      "sqlHash": "6764dacc4e96efdc"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "video_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.video_output_cost.type",
+        "s|colprop|public.project_hourly_stats.video_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.video_output_cost"
+      ],
+      "sqlHash": "66c0aa15a3599442"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "cache_write_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.cache_write_input_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.cache_write_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.cache_write_input_cost"
+      ],
+      "sqlHash": "5f2a1ea142112770"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "cache_write_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.cache_write_input_cost.type",
+        "s|colprop|public.api_key_hourly_stats.cache_write_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.cache_write_input_cost"
+      ],
+      "sqlHash": "54ea4d7019c463ad"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "cache_write_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.cache_write_input_cost.type",
+        "s|colprop|public.project_hourly_model_stats.cache_write_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.cache_write_input_cost"
+      ],
+      "sqlHash": "127d85ac80e61b21"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "cache_write_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.cache_write_input_cost.type",
+        "s|colprop|public.project_hourly_stats.cache_write_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.cache_write_input_cost"
+      ],
+      "sqlHash": "82f008292305c9f0"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.cost.type",
+        "s|colprop|public.global_model_stats.cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.cost"
+      ],
+      "sqlHash": "e44add67e22abf4f"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.input_cost.type",
+        "s|colprop|public.global_model_stats.input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.input_cost"
+      ],
+      "sqlHash": "535ad8c1195fcca1"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.output_cost.type",
+        "s|colprop|public.global_model_stats.output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.output_cost"
+      ],
+      "sqlHash": "05ffca67a80dab9a"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "request_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.request_cost.type",
+        "s|colprop|public.global_model_stats.request_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.request_cost"
+      ],
+      "sqlHash": "6c1d773ea3b89076"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.data_storage_cost.type",
+        "s|colprop|public.global_model_stats.data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.data_storage_cost"
+      ],
+      "sqlHash": "e031671eb07296d3"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "discount_savings"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.discount_savings.type",
+        "s|colprop|public.global_model_stats.discount_savings.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.discount_savings"
+      ],
+      "sqlHash": "4464f8fe2af58763"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "image_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.image_input_cost.type",
+        "s|colprop|public.global_model_stats.image_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.image_input_cost"
+      ],
+      "sqlHash": "9e390ebb631fde19"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "image_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.image_output_cost.type",
+        "s|colprop|public.global_model_stats.image_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.image_output_cost"
+      ],
+      "sqlHash": "2d4b07f42dd90f08"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "video_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.video_output_cost.type",
+        "s|colprop|public.global_model_stats.video_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.video_output_cost"
+      ],
+      "sqlHash": "fe68d65c97176519"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.cached_input_cost.type",
+        "s|colprop|public.global_model_stats.cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.cached_input_cost"
+      ],
+      "sqlHash": "123d114b54ad1210"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "cache_write_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.cache_write_input_cost.type",
+        "s|colprop|public.global_model_stats.cache_write_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.cache_write_input_cost"
+      ],
+      "sqlHash": "5f32f8c6040a8114"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.cost.type",
+        "s|colprop|public.global_source_stats.cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.cost"
+      ],
+      "sqlHash": "fcb3aa96958cecd8"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.input_cost.type",
+        "s|colprop|public.global_source_stats.input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.input_cost"
+      ],
+      "sqlHash": "66f6fb2546084bfd"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.output_cost.type",
+        "s|colprop|public.global_source_stats.output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.output_cost"
+      ],
+      "sqlHash": "e49f5dc27defcc71"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "request_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.request_cost.type",
+        "s|colprop|public.global_source_stats.request_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.request_cost"
+      ],
+      "sqlHash": "576bb2aba5336652"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.data_storage_cost.type",
+        "s|colprop|public.global_source_stats.data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.data_storage_cost"
+      ],
+      "sqlHash": "179074b2aaa4ff84"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "discount_savings"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.discount_savings.type",
+        "s|colprop|public.global_source_stats.discount_savings.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.discount_savings"
+      ],
+      "sqlHash": "13b402acd7f3f64c"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "image_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.image_input_cost.type",
+        "s|colprop|public.global_source_stats.image_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.image_input_cost"
+      ],
+      "sqlHash": "ee9d68b4c2ef3a05"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "image_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.image_output_cost.type",
+        "s|colprop|public.global_source_stats.image_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.image_output_cost"
+      ],
+      "sqlHash": "94224ccdef47d559"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "video_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.video_output_cost.type",
+        "s|colprop|public.global_source_stats.video_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.video_output_cost"
+      ],
+      "sqlHash": "62e0b4ab7d36e11e"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.cached_input_cost.type",
+        "s|colprop|public.global_source_stats.cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.cached_input_cost"
+      ],
+      "sqlHash": "a03b6bdbe958456c"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "cache_write_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.cache_write_input_cost.type",
+        "s|colprop|public.global_source_stats.cache_write_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.cache_write_input_cost"
+      ],
+      "sqlHash": "ef0684724762eab1"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "audio_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.audio_input_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.audio_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.audio_input_cost"
+      ],
+      "sqlHash": "0ccdb533d8b55448"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "audio_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.audio_input_cost.type",
+        "s|colprop|public.api_key_hourly_stats.audio_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.audio_input_cost"
+      ],
+      "sqlHash": "044df3ca3162bdbe"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "audio_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.audio_input_cost.type",
+        "s|colprop|public.global_model_stats.audio_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.audio_input_cost"
+      ],
+      "sqlHash": "a2418fe906d3e7ad"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "audio_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.audio_input_cost.type",
+        "s|colprop|public.global_source_stats.audio_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.audio_input_cost"
+      ],
+      "sqlHash": "81cc31a297cc4f77"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "audio_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.audio_input_cost.type",
+        "s|colprop|public.project_hourly_model_stats.audio_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.audio_input_cost"
+      ],
+      "sqlHash": "d072d333fae1f76d"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "audio_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.audio_input_cost.type",
+        "s|colprop|public.project_hourly_stats.audio_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.audio_input_cost"
+      ],
+      "sqlHash": "26af8e7fd0a5470d"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.cost.type",
+        "s|colprop|public.project_hourly_source_stats.cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.cost"
+      ],
+      "sqlHash": "36631a7302a6e3e7"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.input_cost.type",
+        "s|colprop|public.project_hourly_source_stats.input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.input_cost"
+      ],
+      "sqlHash": "4f4f96662e344e93"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.output_cost.type",
+        "s|colprop|public.project_hourly_source_stats.output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.output_cost"
+      ],
+      "sqlHash": "7807fb639b1ca353"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "request_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.request_cost.type",
+        "s|colprop|public.project_hourly_source_stats.request_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.request_cost"
+      ],
+      "sqlHash": "0faa6e6dd3cacc15"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.data_storage_cost.type",
+        "s|colprop|public.project_hourly_source_stats.data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.data_storage_cost"
+      ],
+      "sqlHash": "338896582fc52067"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "discount_savings"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.discount_savings.type",
+        "s|colprop|public.project_hourly_source_stats.discount_savings.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.discount_savings"
+      ],
+      "sqlHash": "478320e5731a07fe"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "image_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.image_input_cost.type",
+        "s|colprop|public.project_hourly_source_stats.image_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.image_input_cost"
+      ],
+      "sqlHash": "9c1f7cf9620d7070"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "image_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.image_output_cost.type",
+        "s|colprop|public.project_hourly_source_stats.image_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.image_output_cost"
+      ],
+      "sqlHash": "e4247c0497f39844"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "audio_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.audio_input_cost.type",
+        "s|colprop|public.project_hourly_source_stats.audio_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.audio_input_cost"
+      ],
+      "sqlHash": "9f377ef4c4fc97c2"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "video_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.video_output_cost.type",
+        "s|colprop|public.project_hourly_source_stats.video_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.video_output_cost"
+      ],
+      "sqlHash": "e29897b9803d72a3"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.cached_input_cost.type",
+        "s|colprop|public.project_hourly_source_stats.cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.cached_input_cost"
+      ],
+      "sqlHash": "bc8eba38fba77a37"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "cache_write_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.cache_write_input_cost.type",
+        "s|colprop|public.project_hourly_source_stats.cache_write_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.cache_write_input_cost"
+      ],
+      "sqlHash": "da512fa8d4d0f1a7"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "credits_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.credits_cost.type",
+        "s|colprop|public.project_hourly_source_stats.credits_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.credits_cost"
+      ],
+      "sqlHash": "0087f8f2b7d1f601"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "api_keys_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.api_keys_cost.type",
+        "s|colprop|public.project_hourly_source_stats.api_keys_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.api_keys_cost"
+      ],
+      "sqlHash": "1407b59a4902ac41"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "credits_data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.credits_data_storage_cost.type",
+        "s|colprop|public.project_hourly_source_stats.credits_data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.credits_data_storage_cost"
+      ],
+      "sqlHash": "f253956328091338"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "api_keys_data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.api_keys_data_storage_cost.type",
+        "s|colprop|public.project_hourly_source_stats.api_keys_data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.api_keys_data_storage_cost"
+      ],
+      "sqlHash": "355df3c8a329037d"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_history_hourly",
+        "total_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_history_hourly.total_cost.type",
+        "s|colprop|public.model_history_hourly.total_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_history_hourly",
+        "n|sch|public",
+        "n|col|public.model_history_hourly.total_cost"
+      ],
+      "sqlHash": "88c324e99813c2cd"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_provider_mapping_history_hourly",
+        "total_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_provider_mapping_history_hourly.total_cost.type",
+        "s|colprop|public.model_provider_mapping_history_hourly.total_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_provider_mapping_history_hourly",
+        "n|sch|public",
+        "n|col|public.model_provider_mapping_history_hourly.total_cost"
+      ],
+      "sqlHash": "4e2fb5ccdcd2aca0"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_model_stats",
+        "audio_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_model_stats.audio_output_cost.type",
+        "s|colprop|public.api_key_hourly_model_stats.audio_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_model_stats.audio_output_cost"
+      ],
+      "sqlHash": "861b3bfd62ddffb3"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "api_key_hourly_stats",
+        "audio_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.api_key_hourly_stats.audio_output_cost.type",
+        "s|colprop|public.api_key_hourly_stats.audio_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.api_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.api_key_hourly_stats.audio_output_cost"
+      ],
+      "sqlHash": "a971c9f407d57a10"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "audio_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.audio_output_cost.type",
+        "s|colprop|public.global_model_stats.audio_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.audio_output_cost"
+      ],
+      "sqlHash": "50d1ae2f92b2b6b4"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_source_stats",
+        "audio_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_source_stats.audio_output_cost.type",
+        "s|colprop|public.global_source_stats.audio_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_source_stats",
+        "n|sch|public",
+        "n|col|public.global_source_stats.audio_output_cost"
+      ],
+      "sqlHash": "8c41863f4b895208"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "audio_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.audio_output_cost.type",
+        "s|colprop|public.project_hourly_model_stats.audio_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.audio_output_cost"
+      ],
+      "sqlHash": "f45a44c6150316ce"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_source_stats",
+        "audio_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_source_stats.audio_output_cost.type",
+        "s|colprop|public.project_hourly_source_stats.audio_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_source_stats.audio_output_cost"
+      ],
+      "sqlHash": "1307eb4aa8d26b26"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_stats",
+        "audio_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_stats.audio_output_cost.type",
+        "s|colprop|public.project_hourly_stats.audio_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_stats.audio_output_cost"
+      ],
+      "sqlHash": "54414dfbb5aa4af0"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_history",
+        "total_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_history.total_input_cost.type",
+        "s|colprop|public.model_history.total_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_history",
+        "n|sch|public",
+        "n|col|public.model_history.total_input_cost"
+      ],
+      "sqlHash": "16376f821d292de3"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_history",
+        "total_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_history.total_output_cost.type",
+        "s|colprop|public.model_history.total_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_history",
+        "n|sch|public",
+        "n|col|public.model_history.total_output_cost"
+      ],
+      "sqlHash": "9e8e8d75894638b0"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_history",
+        "total_cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_history.total_cached_input_cost.type",
+        "s|colprop|public.model_history.total_cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_history",
+        "n|sch|public",
+        "n|col|public.model_history.total_cached_input_cost"
+      ],
+      "sqlHash": "b054870b250a6452"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_history_hourly",
+        "total_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_history_hourly.total_input_cost.type",
+        "s|colprop|public.model_history_hourly.total_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_history_hourly",
+        "n|sch|public",
+        "n|col|public.model_history_hourly.total_input_cost"
+      ],
+      "sqlHash": "9fbc879792a49548"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_history_hourly",
+        "total_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_history_hourly.total_output_cost.type",
+        "s|colprop|public.model_history_hourly.total_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_history_hourly",
+        "n|sch|public",
+        "n|col|public.model_history_hourly.total_output_cost"
+      ],
+      "sqlHash": "2754632ae2ad81dd"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_history_hourly",
+        "total_cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_history_hourly.total_cached_input_cost.type",
+        "s|colprop|public.model_history_hourly.total_cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_history_hourly",
+        "n|sch|public",
+        "n|col|public.model_history_hourly.total_cached_input_cost"
+      ],
+      "sqlHash": "5faf37e1e0abbc4d"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_provider_mapping_history",
+        "total_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_provider_mapping_history.total_input_cost.type",
+        "s|colprop|public.model_provider_mapping_history.total_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_provider_mapping_history",
+        "n|sch|public",
+        "n|col|public.model_provider_mapping_history.total_input_cost"
+      ],
+      "sqlHash": "9a0756336af77e25"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_provider_mapping_history",
+        "total_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_provider_mapping_history.total_output_cost.type",
+        "s|colprop|public.model_provider_mapping_history.total_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_provider_mapping_history",
+        "n|sch|public",
+        "n|col|public.model_provider_mapping_history.total_output_cost"
+      ],
+      "sqlHash": "20b7298fb8bb2e9d"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_provider_mapping_history",
+        "total_cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_provider_mapping_history.total_cached_input_cost.type",
+        "s|colprop|public.model_provider_mapping_history.total_cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_provider_mapping_history",
+        "n|sch|public",
+        "n|col|public.model_provider_mapping_history.total_cached_input_cost"
+      ],
+      "sqlHash": "fb866fb006eda49d"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_provider_mapping_history_hourly",
+        "total_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_provider_mapping_history_hourly.total_input_cost.type",
+        "s|colprop|public.model_provider_mapping_history_hourly.total_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_provider_mapping_history_hourly",
+        "n|sch|public",
+        "n|col|public.model_provider_mapping_history_hourly.total_input_cost"
+      ],
+      "sqlHash": "a0611b2d02bb97c5"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_provider_mapping_history_hourly",
+        "total_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_provider_mapping_history_hourly.total_output_cost.type",
+        "s|colprop|public.model_provider_mapping_history_hourly.total_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_provider_mapping_history_hourly",
+        "n|sch|public",
+        "n|col|public.model_provider_mapping_history_hourly.total_output_cost"
+      ],
+      "sqlHash": "0fe6217561aa1047"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "model_provider_mapping_history_hourly",
+        "total_cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.model_provider_mapping_history_hourly.total_cached_input_cost.type",
+        "s|colprop|public.model_provider_mapping_history_hourly.total_cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.model_provider_mapping_history_hourly",
+        "n|sch|public",
+        "n|col|public.model_provider_mapping_history_hourly.total_cached_input_cost"
+      ],
+      "sqlHash": "6546bf4934d1cc57"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "provider_key_hourly_stats",
+        "cost"
+      ],
+      "writes": [
+        "s|colprop|public.provider_key_hourly_stats.cost.type",
+        "s|colprop|public.provider_key_hourly_stats.cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.provider_key_hourly_stats",
+        "n|sch|public",
+        "n|col|public.provider_key_hourly_stats.cost"
+      ],
+      "sqlHash": "40f42c0808170654"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_model_stats",
+        "provider_margin_amount"
+      ],
+      "writes": [
+        "s|colprop|public.global_model_stats.provider_margin_amount.type",
+        "s|colprop|public.global_model_stats.provider_margin_amount.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_model_stats",
+        "n|sch|public",
+        "n|col|public.global_model_stats.provider_margin_amount"
+      ],
+      "sqlHash": "91898fac0a702e7b"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "project_hourly_model_stats",
+        "provider_margin_amount"
+      ],
+      "writes": [
+        "s|colprop|public.project_hourly_model_stats.provider_margin_amount.type",
+        "s|colprop|public.project_hourly_model_stats.provider_margin_amount.default"
+      ],
+      "reads": [
+        "n|tbl|public.project_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.project_hourly_model_stats.provider_margin_amount"
+      ],
+      "sqlHash": "d473e6ed422b674c"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.cost.type",
+        "s|colprop|public.global_hourly_model_stats.cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.cost"
+      ],
+      "sqlHash": "14809837b51a8079"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.input_cost.type",
+        "s|colprop|public.global_hourly_model_stats.input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.input_cost"
+      ],
+      "sqlHash": "8b0065b71b1014d2"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.output_cost.type",
+        "s|colprop|public.global_hourly_model_stats.output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.output_cost"
+      ],
+      "sqlHash": "e91b5d2265e6c61b"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "request_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.request_cost.type",
+        "s|colprop|public.global_hourly_model_stats.request_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.request_cost"
+      ],
+      "sqlHash": "22013f5f0dc2a8d7"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.data_storage_cost.type",
+        "s|colprop|public.global_hourly_model_stats.data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.data_storage_cost"
+      ],
+      "sqlHash": "35c5732e4aad9ff3"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "discount_savings"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.discount_savings.type",
+        "s|colprop|public.global_hourly_model_stats.discount_savings.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.discount_savings"
+      ],
+      "sqlHash": "dbf3a6f898c16338"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "image_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.image_input_cost.type",
+        "s|colprop|public.global_hourly_model_stats.image_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.image_input_cost"
+      ],
+      "sqlHash": "f1a0b932a6c7d2ea"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "image_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.image_output_cost.type",
+        "s|colprop|public.global_hourly_model_stats.image_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.image_output_cost"
+      ],
+      "sqlHash": "e9f016f02f5ed5bf"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "audio_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.audio_input_cost.type",
+        "s|colprop|public.global_hourly_model_stats.audio_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.audio_input_cost"
+      ],
+      "sqlHash": "fcb2c3eced3e635d"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "audio_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.audio_output_cost.type",
+        "s|colprop|public.global_hourly_model_stats.audio_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.audio_output_cost"
+      ],
+      "sqlHash": "94bbbebae082a7b7"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "video_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.video_output_cost.type",
+        "s|colprop|public.global_hourly_model_stats.video_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.video_output_cost"
+      ],
+      "sqlHash": "37934ffcb1ebce3d"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.cached_input_cost.type",
+        "s|colprop|public.global_hourly_model_stats.cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.cached_input_cost"
+      ],
+      "sqlHash": "f37d7b2dd78e8794"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "cache_write_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.cache_write_input_cost.type",
+        "s|colprop|public.global_hourly_model_stats.cache_write_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.cache_write_input_cost"
+      ],
+      "sqlHash": "416ab66c5a6d16f1"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_model_stats",
+        "provider_margin_amount"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_model_stats.provider_margin_amount.type",
+        "s|colprop|public.global_hourly_model_stats.provider_margin_amount.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_model_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_model_stats.provider_margin_amount"
+      ],
+      "sqlHash": "aa38c1c3b9b41b73"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.cost.type",
+        "s|colprop|public.global_hourly_source_stats.cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.cost"
+      ],
+      "sqlHash": "47c0570b7a05c3a4"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.input_cost.type",
+        "s|colprop|public.global_hourly_source_stats.input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.input_cost"
+      ],
+      "sqlHash": "50b266a5da023ec8"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.output_cost.type",
+        "s|colprop|public.global_hourly_source_stats.output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.output_cost"
+      ],
+      "sqlHash": "cf8d38d349f1c137"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "request_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.request_cost.type",
+        "s|colprop|public.global_hourly_source_stats.request_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.request_cost"
+      ],
+      "sqlHash": "9bf1fb6ffa96b6c5"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "data_storage_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.data_storage_cost.type",
+        "s|colprop|public.global_hourly_source_stats.data_storage_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.data_storage_cost"
+      ],
+      "sqlHash": "1c70014b72ece132"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "discount_savings"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.discount_savings.type",
+        "s|colprop|public.global_hourly_source_stats.discount_savings.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.discount_savings"
+      ],
+      "sqlHash": "697a5b7a5e9d3ed5"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "image_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.image_input_cost.type",
+        "s|colprop|public.global_hourly_source_stats.image_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.image_input_cost"
+      ],
+      "sqlHash": "2fdd2cc8171786dc"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "image_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.image_output_cost.type",
+        "s|colprop|public.global_hourly_source_stats.image_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.image_output_cost"
+      ],
+      "sqlHash": "c6ad905972f61fba"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "audio_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.audio_input_cost.type",
+        "s|colprop|public.global_hourly_source_stats.audio_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.audio_input_cost"
+      ],
+      "sqlHash": "095adeca0a3f2d99"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "audio_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.audio_output_cost.type",
+        "s|colprop|public.global_hourly_source_stats.audio_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.audio_output_cost"
+      ],
+      "sqlHash": "cdda56b6c1fef447"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "video_output_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.video_output_cost.type",
+        "s|colprop|public.global_hourly_source_stats.video_output_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.video_output_cost"
+      ],
+      "sqlHash": "23904d95d4c53286"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "cached_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.cached_input_cost.type",
+        "s|colprop|public.global_hourly_source_stats.cached_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.cached_input_cost"
+      ],
+      "sqlHash": "a71875cbaaab811c"
+    },
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "global_hourly_source_stats",
+        "cache_write_input_cost"
+      ],
+      "writes": [
+        "s|colprop|public.global_hourly_source_stats.cache_write_input_cost.type",
+        "s|colprop|public.global_hourly_source_stats.cache_write_input_cost.default"
+      ],
+      "reads": [
+        "n|tbl|public.global_hourly_source_stats",
+        "n|sch|public",
+        "n|col|public.global_hourly_source_stats.cache_write_input_cost"
+      ],
+      "sqlHash": "e90e77106d20ad84"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"request_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"discount_savings\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"image_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"image_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"credits_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"api_keys_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"credits_data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"api_keys_data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"request_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"discount_savings\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"image_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"image_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"credits_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"api_keys_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"credits_data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"api_keys_data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"request_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"discount_savings\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"image_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"image_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"credits_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"api_keys_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"credits_data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"api_keys_data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"request_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"discount_savings\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"image_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"image_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"credits_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"api_keys_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"credits_data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"api_keys_data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_history\",\"total_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_provider_mapping_history\",\"total_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"video_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"video_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"video_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"video_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"cache_write_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"cache_write_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"cache_write_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"cache_write_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"request_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"discount_savings\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"image_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"image_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"video_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"cache_write_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"request_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"discount_savings\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"image_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"image_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"video_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"cache_write_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"audio_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"audio_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"audio_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"audio_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"audio_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"audio_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"request_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"discount_savings\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"image_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"image_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"audio_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"video_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"cache_write_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"credits_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"api_keys_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"credits_data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"api_keys_data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_history_hourly\",\"total_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_provider_mapping_history_hourly\",\"total_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_model_stats\",\"audio_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"api_key_hourly_stats\",\"audio_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"audio_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_source_stats\",\"audio_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"audio_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_source_stats\",\"audio_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_stats\",\"audio_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_history\",\"total_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_history\",\"total_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_history\",\"total_cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_history_hourly\",\"total_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_history_hourly\",\"total_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_history_hourly\",\"total_cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_provider_mapping_history\",\"total_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_provider_mapping_history\",\"total_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_provider_mapping_history\",\"total_cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_provider_mapping_history_hourly\",\"total_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_provider_mapping_history_hourly\",\"total_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"model_provider_mapping_history_hourly\",\"total_cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"provider_key_hourly_stats\",\"cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_model_stats\",\"provider_margin_amount\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"project_hourly_model_stats\",\"provider_margin_amount\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"request_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"discount_savings\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"image_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"image_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"audio_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"audio_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"video_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"cache_write_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_model_stats\",\"provider_margin_amount\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"request_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"data_storage_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"discount_savings\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"image_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"image_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"audio_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"audio_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"video_output_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"cached_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    },
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"global_hourly_source_stats\",\"cache_write_input_cost\"]",
+      "set": {
+        "type": "double precision"
+      }
+    }
+  ]
+}
