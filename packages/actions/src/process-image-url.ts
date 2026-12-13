@@ -168,11 +168,15 @@ export async function processImageUrl(
 		}
 
 		const { data, isBase64 } = parsed;
-		const mimeType = parsed.mediaType.toLowerCase();
+		const declaredType = parsed.mediaType.toLowerCase();
+		// A generic binary type is identified by its bytes, as for remote URLs.
+		const sniffDeclaredType = GENERIC_BINARY_TYPES.has(declaredType);
 
 		// Validate it's an image MIME type
-		if (!mimeType.startsWith("image/")) {
-			logger.warn("Non-image MIME type in data URL", { mimeType });
+		if (!sniffDeclaredType && !declaredType.startsWith("image/")) {
+			logger.warn("Non-image MIME type in data URL", {
+				mimeType: declaredType,
+			});
 			throw new RequestError("Data URL must contain an image");
 		}
 
@@ -214,6 +218,18 @@ export async function processImageUrl(
 			throw new ImageSizeLimitError(
 				getImageSizeErrorMessage(maxSizeMB, actualSizeMB, userPlan),
 			);
+		}
+
+		const mimeType = sniffDeclaredType
+			? sniffRasterImageMimeType(
+					Buffer.from(base64Data.slice(0, 16), "base64"),
+				)
+			: declaredType;
+		if (!mimeType) {
+			logger.warn("Non-image MIME type in data URL", {
+				mimeType: declaredType,
+			});
+			throw new RequestError("Data URL must contain an image");
 		}
 
 		return {
