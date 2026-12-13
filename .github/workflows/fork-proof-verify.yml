@@ -1,0 +1,14 @@
+name: fork-proof-verify
+
+on:
+  push:
+    branches:
+      - pc/llmgw-OD1-verify-proof
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  build:
+    uses: ./.github/workflows/verify.yml
