@@ -37,5 +37,5 @@ jobs:
         run: |
           files="apps/gateway/src/refusal.spec.ts apps/gateway/src/aisdk/tools/shared.ts apps/gateway/src/aisdk/tools/convert-chat-to-generate.ts apps/gateway/src/aisdk/tools/convert-streaming-to-parts.ts"
           pnpm exec eslint $files
-          pnpm exec prettier --check $files
+          pnpm exec prettier --check $files "apps/docs/content/(gateway)/learn/structured-outputs.mdx"
           pnpm --filter gateway exec tsc --noEmit
