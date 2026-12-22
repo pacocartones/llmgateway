@@ -27,16 +27,13 @@ function mapFinishReason(finishReason: string | null | undefined): string {
 
 /**
  * v2 reports the finish reason as a string; v3 and v4 as `{ unified, raw }`,
- * where `other` replaces `unknown`. A refused turn ends with `stop` upstream;
- * the AI SDK's own OpenAI provider reports it as `content-filter`.
+ * where `other` replaces `unknown`.
  */
 export function buildFinishReason(
 	specVersion: SpecVersion,
 	finishReason: string | null | undefined,
-	refused = false,
 ): string | { unified: string; raw: string | undefined } {
-	const mapped = mapFinishReason(finishReason);
-	const unified = refused && mapped === "stop" ? "content-filter" : mapped;
+	const unified = mapFinishReason(finishReason);
 	if (specVersion === 2) {
 		return unified;
 	}

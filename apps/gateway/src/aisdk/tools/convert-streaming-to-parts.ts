@@ -21,7 +21,6 @@ interface ChatStreamChunk {
 	choices?: {
 		delta?: {
 			content?: string | null;
-			refusal?: string | null;
 			reasoning?: string | null;
 			reasoning_content?: string | null;
 			annotations?: Annotation[];
@@ -66,7 +65,6 @@ export interface StreamingPartsState {
 	collectedSources: SourcePart[];
 	webSearchToolCallId: string | null;
 	rawFinishReason: string | undefined;
-	refused: boolean;
 	usage: ChatUsage | undefined;
 	cost: number | undefined;
 	cached: boolean | undefined;
@@ -98,7 +96,6 @@ export function createStreamingPartsState({
 		collectedSources: [],
 		webSearchToolCallId: null,
 		rawFinishReason: undefined,
-		refused: false,
 		usage: undefined,
 		cost: undefined,
 		cached: undefined,
@@ -226,14 +223,7 @@ export function processChatChunk(
 		}
 	}
 
-	if (delta.refusal) {
-		state.refused = true;
-	}
-	// The spec has no refusal part, so a refusal streams as text.
-	for (const text of [delta.content, delta.refusal]) {
-		if (!text) {
-			continue;
-		}
+	if (delta.content) {
 		// Reasoning always precedes the answer; closing it here keeps the two
 		// blocks from interleaving in clients that render them separately.
 		closeReasoning(state, parts);
@@ -244,7 +234,7 @@ export function processChatChunk(
 		parts.push({
 			type: "text-delta",
 			id: state.textBlockId,
-			delta: text,
+			delta: delta.content,
 		});
 	}
 
@@ -360,11 +350,7 @@ export function finalizeStream(state: StreamingPartsState): Part[] {
 
 	parts.push({
 		type: "finish",
-		finishReason: buildFinishReason(
-			state.specVersion,
-			state.rawFinishReason,
-			state.refused,
-		),
+		finishReason: buildFinishReason(state.specVersion, state.rawFinishReason),
 		usage: usageFromChat(state.specVersion, state.usage),
 		...(providerMetadata && { providerMetadata }),
 	});

@@ -20,8 +20,6 @@ export interface ChatCompletionResponse {
 	choices?: {
 		message?: {
 			content?: string | null;
-			refusal?: string | null;
-			refusal_before_content?: boolean;
 			reasoning?: string | null;
 			reasoning_content?: string | null;
 			annotations?: Annotation[];
@@ -84,15 +82,8 @@ export function convertChatToGenerateResult({
 	}
 	content.push(...sources);
 
-	// The spec has no refusal part; the refusal is text, in the model's order.
-	const texts = [message?.content, message?.refusal];
-	if (message?.refusal_before_content) {
-		texts.reverse();
-	}
-	for (const text of texts) {
-		if (text) {
-			content.push({ type: "text", text });
-		}
+	if (message?.content) {
+		content.push({ type: "text", text: message.content });
 	}
 
 	for (const toolCall of message?.tool_calls ?? []) {
@@ -114,11 +105,7 @@ export function convertChatToGenerateResult({
 
 	return {
 		content,
-		finishReason: buildFinishReason(
-			specVersion,
-			choice?.finish_reason,
-			!!message?.refusal,
-		),
+		finishReason: buildFinishReason(specVersion, choice?.finish_reason),
 		usage: usageFromChat(specVersion, response.usage),
 		...(providerMetadata && { providerMetadata }),
 		warnings,
