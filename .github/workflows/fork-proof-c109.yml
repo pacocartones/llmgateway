@@ -1,0 +1,41 @@
+# Fork-only proof workflow: never part of an upstream change.
+name: fork-proof-c109
+
+on:
+  push:
+    branches:
+      - "pc/llmgw-c109-red"
+      - "pc/llmgw-c109-green*"
+      - "pc/llmgw-c109-revert"
+
+permissions:
+  contents: read
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ./.github/actions/setup
+
+      - name: Build core and the test database
+        run: pnpm run setup
+
+      - name: Specs
+        run: >-
+          pnpm vitest run
+          apps/gateway/src/refusal.spec.ts
+          apps/gateway/src/aisdk
+
+      - name: Typecheck, lint and format
+        if: ${{ !cancelled() }}
+        run: |
+          files="apps/gateway/src/refusal.spec.ts apps/gateway/src/aisdk/tools/shared.ts apps/gateway/src/aisdk/tools/convert-chat-to-generate.ts apps/gateway/src/aisdk/tools/convert-streaming-to-parts.ts"
+          pnpm exec eslint $files
+          pnpm exec prettier --check $files
+          pnpm --filter gateway exec tsc --noEmit
