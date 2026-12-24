@@ -313,11 +313,13 @@ function extractUpstreamErrorMessage(value: unknown, fallback: string): string {
 		if (typeof topLevelMessage === "string" && topLevelMessage) {
 			return topLevelMessage;
 		}
-		// DeepInfra: a string, or a list of validation errors.
+		// DeepInfra: a string, or a list of validation errors. ElevenLabs: an
+		// object with a `message`.
 		const { detail } = value as { detail?: unknown };
 		const detailMessage = Array.isArray(detail)
 			? (detail[0] as { msg?: unknown } | undefined)?.msg
-			: detail;
+			: ((detail as { message?: unknown } | null | undefined)?.message ??
+				detail);
 		if (typeof detailMessage === "string" && detailMessage) {
 			return detailMessage;
 		}
@@ -2019,7 +2021,8 @@ async function handleSpeech(c: Context<ServerTypes>): Promise<Response> {
 				const normalizedUpstreamError: SpeechErrorBody = {
 					error: {
 						message: extractUpstreamErrorMessage(
-							upstreamJson,
+							// A denied voice can depend on our key's plan: status only.
+							voiceAccessDenied ? undefined : upstreamJson,
 							upstreamResponse.statusText || "Upstream error",
 						),
 						type: errorType,
