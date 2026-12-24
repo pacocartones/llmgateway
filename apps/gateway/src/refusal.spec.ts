@@ -45,16 +45,34 @@ async function readSse(res: Response): Promise<SseEvent[]> {
 	return events;
 }
 
-function post(path: string, body: Record<string, unknown>) {
+function post(
+	path: string,
+	body: Record<string, unknown>,
+	headers: Record<string, string> = {},
+) {
 	return app.request(path, {
 		method: "POST",
 		headers: {
+			...headers,
 			"Content-Type": "application/json",
 			Authorization: `Bearer ${TOKEN}`,
 			"x-no-fallback": "true",
 		},
 		body: JSON.stringify(body),
 	});
+}
+
+// The AI SDK's own wire format: the model and the mode travel in headers.
+function postAiSdk(model: string, stream: boolean, prompt: string) {
+	return post(
+		"/v4/ai/language-model",
+		{ prompt: [{ role: "user", content: [{ type: "text", text: prompt }] }] },
+		{
+			"ai-language-model-id": model,
+			"ai-language-model-specification-version": "4",
+			"ai-language-model-streaming": String(stream),
+		},
+	);
 }
 
 // Every prompt is unique so a cached entry from an earlier run never answers.
@@ -341,6 +359,35 @@ describe("model refusals", () => {
 			).toBe("refusal");
 			await expectRefusalLog();
 		});
+
+		test("/v4/ai/language-model returns the refusal as text with finish reason content-filter", async () => {
+			const res = await postAiSdk(model, false, refusalPrompt());
+			expect(res.status).toBe(200);
+			const json = await res.json();
+			expect(json.content).toEqual([{ type: "text", text: MOCK_REFUSAL }]);
+			expect(json.finishReason).toEqual({
+				unified: "content-filter",
+				raw: "stop",
+			});
+			await expectRefusalLog();
+		});
+
+		test("/v4/ai/language-model streams the refusal as text with finish reason content-filter", async () => {
+			const res = await postAiSdk(model, true, refusalPrompt());
+			expect(res.status).toBe(200);
+			const parts = (await readSse(res)).map((e) => e.data);
+			expect(
+				parts
+					.filter((part) => part.type === "text-delta")
+					.map((part) => part.delta)
+					.join(""),
+			).toBe(MOCK_REFUSAL);
+			expect(parts.at(-1)).toMatchObject({
+				type: "finish",
+				finishReason: { unified: "content-filter", raw: "stop" },
+			});
+			await expectRefusalLog();
+		});
 	});
 
 	test("/v1/chat/completions replays an assistant refusal as its text", async () => {
@@ -441,6 +488,23 @@ describe("model refusals", () => {
 							.join("");
 				expect(text.indexOf(texts[0])).toBeLessThan(text.indexOf(texts[1]));
 				expect(text.indexOf(texts[0])).toBeGreaterThanOrEqual(0);
+			},
+		);
+
+		test.each([false, true])(
+			"/v4/ai/language-model keeps the order (stream: %s)",
+			async (stream) => {
+				const res = await postAiSdk("openai/gpt-5.5", stream, prompt());
+				expect(res.status).toBe(200);
+				const text = stream
+					? (await readSse(res))
+							.filter((e) => e.data?.type === "text-delta")
+							.map((e) => e.data.delta)
+							.join("")
+					: (await res.json()).content
+							.map((part: { text: string }) => part.text)
+							.join("");
+				expect(text).toBe(texts.join(""));
 			},
 		);
 	});
