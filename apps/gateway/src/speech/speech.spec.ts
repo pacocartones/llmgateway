@@ -1380,6 +1380,48 @@ describe("speech", () => {
 		},
 	);
 
+	test("/v1/audio/speech surfaces ElevenLabs' error detail", async () => {
+		await seedKeys(
+			"real-token-speech-eleven-detail",
+			"token-id-speech-eleven-detail",
+			"elevenlabs",
+		);
+		const message = "Invalid voice settings: speed must be between 0.7 and 1.2";
+		const spy = mockJsonSpeech(
+			{
+				detail: {
+					type: "validation_error",
+					code: "invalid_voice_settings",
+					message,
+					param: "speed",
+				},
+			},
+			400,
+		);
+		try {
+			const res = await app.request("/v1/audio/speech", {
+				method: "POST",
+				headers: {
+					"Content-Type": "application/json",
+					Authorization: "Bearer real-token-speech-eleven-detail",
+				},
+				body: JSON.stringify({
+					model: "eleven-multilingual-v2",
+					input: "Hello",
+					speed: 2,
+				}),
+			});
+
+			expect(res.status).toBe(400);
+			expect((await res.json()).error).toMatchObject({
+				message,
+				type: "invalid_request_error",
+			});
+		} finally {
+			spy.mockRestore();
+		}
+	});
+
 	test.each([
 		[
 			{ model: "chatterbox-multilingual", language: "xx" },
