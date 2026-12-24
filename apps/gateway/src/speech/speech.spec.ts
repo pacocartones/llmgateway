@@ -1,3 +1,4 @@
+import { resetKeyHealth as oddReset } from "@/lib/api-key-health.js";
 import { describe, expect, test, vi } from "vitest";
 
 import { app } from "@/app.js";
@@ -1420,6 +1421,65 @@ describe("speech", () => {
 		} finally {
 			spy.mockRestore();
 		}
+	});
+
+	test("odd error bodies", async () => {
+		await seedKeys("odd-eleven", "odd-eleven-id", "elevenlabs");
+		await seedKeys("odd-deepinfra", "odd-deepinfra-id", "deepinfra");
+		await seedKeys("odd-mistral", "odd-mistral-id", "mistral");
+		const msg = "M";
+		const cases: [string, string, number, unknown][] = [
+			["object message", "eleven", 400, { detail: { message: msg } }],
+			["object message 422", "eleven", 422, { detail: { message: msg } }],
+			["object no message", "eleven", 400, { detail: { code: "x" } }],
+			["object empty message", "eleven", 400, { detail: { message: "" } }],
+			["object null message", "eleven", 400, { detail: { message: null } }],
+			["object number message", "eleven", 400, { detail: { message: 5 } }],
+			["object nested message", "eleven", 400, { detail: { message: { a: 1 } } }],
+			["null detail", "eleven", 400, { detail: null }],
+			["no detail", "eleven", 400, {}],
+			["number detail", "eleven", 400, { detail: 7 }],
+			["list detail", "eleven", 422, { detail: [{ msg }] }],
+			["empty list", "eleven", 422, { detail: [] }],
+			["list of null", "eleven", 422, { detail: [null] }],
+			["string detail", "deepinfra", 422, { detail: msg }],
+			["list detail", "deepinfra", 422, { detail: [{ msg }] }],
+			["object detail", "deepinfra", 422, { detail: { message: msg } }],
+			["top-level message", "mistral", 400, { message: msg }],
+			["error wins over detail", "eleven", 400, { error: { message: "E" }, detail: { message: msg } }],
+			["message wins over detail", "eleven", 400, { message: "T", detail: { message: msg } }],
+			["own key 401", "eleven", 401, { detail: { message: msg } }],
+			["own key 429", "eleven", 429, { detail: { message: msg } }],
+			["own key 500", "eleven", 500, { detail: { message: msg } }],
+			["voice denied 403", "eleven", 403, { detail: { code: "voice_access_denied", message: msg } }],
+			["other 403", "eleven", 403, { detail: { code: "other", message: msg } }],
+		];
+		const models: Record<string, string> = {
+			eleven: "eleven-multilingual-v2",
+			deepinfra: "chatterbox-multilingual",
+			mistral: "mistral/voxtral-mini-tts-3-1",
+		};
+		const lines: string[] = [];
+		for (const [name, who, status, body] of cases) {
+			oddReset();
+			const spy = mockJsonSpeech(body, status);
+			try {
+				const res = await app.request("/v1/audio/speech", {
+					method: "POST",
+					headers: { "Content-Type": "application/json", Authorization: `Bearer odd-${who}` },
+					body: JSON.stringify({
+						model: models[who],
+						input: "Hello",
+						...(name === "voice denied 403" ? { voice: "21m00Tcm4TlvDq8ikWAM" } : {}),
+					}),
+				});
+				lines.push(`ODD | ${who} | ${name} | ${status} | ${res.status} | ${await res.text()}`);
+			} finally {
+				spy.mockRestore();
+			}
+		}
+		console.log(lines.join("\n"));
+		expect(lines).toHaveLength(cases.length);
 	});
 
 	test.each([
