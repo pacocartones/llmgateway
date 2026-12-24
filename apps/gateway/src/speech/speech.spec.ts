@@ -1422,6 +1422,38 @@ describe("speech", () => {
 		}
 	});
 
+	test("/v1/audio/speech says why the customer's own key cannot use a voice", async () => {
+		await seedKeys(
+			"real-token-speech-eleven-voice",
+			"token-id-speech-eleven-voice",
+			"elevenlabs",
+		);
+		const message = "You do not have access to this voice";
+		const spy = mockJsonSpeech(
+			{ detail: { code: "voice_access_denied", message } },
+			403,
+		);
+		try {
+			const res = await app.request("/v1/audio/speech", {
+				method: "POST",
+				headers: {
+					"Content-Type": "application/json",
+					Authorization: "Bearer real-token-speech-eleven-voice",
+				},
+				body: JSON.stringify({
+					model: "eleven-multilingual-v2",
+					input: "Hello",
+					voice: "NoAccessVoiceId00000",
+				}),
+			});
+
+			expect(res.status).toBe(403);
+			expect((await res.json()).error.message).toBe(message);
+		} finally {
+			spy.mockRestore();
+		}
+	});
+
 	test.each([
 		[
 			{ model: "chatterbox-multilingual", language: "xx" },

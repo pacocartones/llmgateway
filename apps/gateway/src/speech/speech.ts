@@ -2022,7 +2022,9 @@ async function handleSpeech(c: Context<ServerTypes>): Promise<Response> {
 					error: {
 						message: extractUpstreamErrorMessage(
 							// A denied voice can depend on our key's plan: status only.
-							voiceAccessDenied ? undefined : upstreamJson,
+							voiceAccessDenied && credentialSource === "platform"
+								? undefined
+								: upstreamJson,
 							upstreamResponse.statusText || "Upstream error",
 						),
 						type: errorType,
